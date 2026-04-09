@@ -1,0 +1,24 @@
+# 个人配置
+config.json
+progress.json
+
+# 调试截图
+_test.png
+_unknown_*.png
+_home_fail_*.png
+debug_*.png
+chapter_ref.png
+
+# 调试脚本
+debug_read.py
+_check_feats.py
+_debug_feats.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
